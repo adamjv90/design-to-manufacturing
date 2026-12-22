@@ -1,0 +1,12 @@
+{
+  "name": "cad-workflows",
+  "interface": { "displayName": "CAD Workflows" },
+  "plugins": [
+    {
+      "name": "design-to-manufacturing",
+      "source": { "source": "local", "path": "./plugins/design-to-manufacturing" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}
