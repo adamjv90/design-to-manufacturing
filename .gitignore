@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/verify.py
+!/.agents/
+!/.agents/plugins/
+!/.agents/plugins/marketplace.json
+!/plugins/
+!/plugins/design-to-manufacturing/
+!/plugins/design-to-manufacturing/plugin.json
+!/plugins/design-to-manufacturing/skills/
+!/plugins/design-to-manufacturing/skills/design-to-manufacturing/
+!/plugins/design-to-manufacturing/skills/design-to-manufacturing/SKILL.md
