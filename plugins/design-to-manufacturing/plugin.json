@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-to-manufacturing",
+  "version": "1.0.0",
+  "description": "Create and review parametric CAD with PythonSCAD, then optionally request a Xometry quote or prepare an order for approval."
+}
